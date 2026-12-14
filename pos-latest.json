@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/ezz2020XC/ezz2020XC/raw/downloads/ALT-3D-POS-Setup-1.6.0.exe",
-  "sha256": "ef6fda1b2c066be52401eea44348790c9ffd6c295688a90944ae1dd6179d9f24",
-  "notes": "Find returning customers by old receipt number, recent customers list, sale panel with qty/price/remove and savings, competition ranking only, daily tasks, staff PINs, layaway and quote settings",
-  "published": "2026-12-14T20:40:52.949Z"
+  "version": "1.6.1",
+  "url": "https://github.com/ezz2020XC/ezz2020XC/raw/downloads/ALT-3D-POS-Setup-1.6.1.exe",
+  "sha256": "83e01427fbf97537c6385769c17b63b95119827e2a73a2095139da06d242a98b",
+  "notes": "Sign in with PIN only (no clock-in needed), Competition button in the top bar, fixed product pictures overlapping names",
+  "published": "2026-12-14T21:04:29.526Z"
 }
