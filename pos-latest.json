@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/ezz2020XC/ezz2020XC/raw/downloads/ALT-3D-POS-Setup-1.7.0.exe",
-  "sha256": "14b05fb2540b6a6ac3b4d50f536de069f4d2b70b45f79c691849c111b7b40b11",
-  "notes": "Orders board: print, text the client, pickup. Returns in Inventory. Low-stock list with pieces to ask for.",
-  "published": "2026-12-14T21:51:11.430Z"
+  "version": "1.7.1",
+  "url": "https://github.com/ezz2020XC/ezz2020XC/raw/downloads/ALT-3D-POS-Setup-1.7.1.exe",
+  "sha256": "cc17addb5488ab27bc3f12c1a2c9f7fd0382d7f7ef9c42df68a981352a117b24",
+  "notes": "Kiosk Studio 3.9.4 (same as the website), sign-in name search, Manager sign in, staff from other stores need manager OK",
+  "published": "2026-12-14T22:14:45.754Z"
 }
