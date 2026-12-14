@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "url": "https://github.com/ezz2020XC/ezz2020XC/raw/downloads/ALT-3D-POS-Setup-1.6.1.exe",
-  "sha256": "83e01427fbf97537c6385769c17b63b95119827e2a73a2095139da06d242a98b",
-  "notes": "Sign in with PIN only (no clock-in needed), Competition button in the top bar, fixed product pictures overlapping names",
-  "published": "2026-12-14T21:04:29.526Z"
+  "version": "1.6.2",
+  "url": "https://github.com/ezz2020XC/ezz2020XC/raw/downloads/ALT-3D-POS-Setup-1.6.2.exe",
+  "sha256": "4794a08f43c56c9a8d75f2626722756d772f790fb1ba75fd57ee84b32d2d92e2",
+  "notes": "Add an item window like Nova (price per item, quantity, subtotal, discount, keypad); pictures for every product",
+  "published": "2026-12-14T21:16:15.689Z"
 }
