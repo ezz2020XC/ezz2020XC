@@ -1,7 +1,7 @@
 {
-  "version": "1.7.1",
-  "url": "https://github.com/ezz2020XC/ezz2020XC/raw/downloads/ALT-3D-POS-Setup-1.7.1.exe",
-  "sha256": "cc17addb5488ab27bc3f12c1a2c9f7fd0382d7f7ef9c42df68a981352a117b24",
-  "notes": "Kiosk Studio 3.9.4 (same as the website), sign-in name search, Manager sign in, staff from other stores need manager OK",
-  "published": "2026-12-14T22:14:45.754Z"
+  "version": "1.7.2",
+  "url": "https://github.com/ezz2020XC/ezz2020XC/raw/downloads/ALT-3D-POS-Setup-1.7.2.exe",
+  "sha256": "2e4a98ea16d4461700d09178cc191de0fa69bc0a6ef076b059b4323e85f7dc4e",
+  "notes": "Kiosk Studio: pick sizes and people/objects on the Order step, everything goes to the checkout",
+  "published": "2026-12-29T19:30:20.553Z"
 }
