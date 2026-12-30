@@ -1,7 +1,7 @@
 {
-  "version": "1.7.2",
-  "url": "https://github.com/ezz2020XC/ezz2020XC/raw/downloads/ALT-3D-POS-Setup-1.7.2.exe",
-  "sha256": "2e4a98ea16d4461700d09178cc191de0fa69bc0a6ef076b059b4323e85f7dc4e",
-  "notes": "Kiosk Studio: pick sizes and people/objects on the Order step, everything goes to the checkout",
-  "published": "2026-12-29T19:30:20.553Z"
+  "version": "1.8.0",
+  "url": "https://github.com/ezz2020XC/ezz2020XC/raw/downloads/ALT-3D-POS-Setup-1.8.0.exe",
+  "sha256": "f8cdf5a5e818e882f125ee7d28a6bacccfaa8e4f32df99475e87c6396d8e27d9",
+  "notes": "Cash/Card first with 3% card fee, Complete sale, % discounts, new product photos, Manager mode, receipts by search",
+  "published": "2026-12-30T18:38:48.647Z"
 }
